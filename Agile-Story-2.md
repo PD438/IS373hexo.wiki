@@ -1,5 +1,5 @@
 Epic:
-As a registered user, I need to be able to log into my MGM Rewards account.
+As a registered user, I need to be able to log into my Esports page account.
 
 User Story:
 As a registered user, I want to log into my account with my username and password so that I can access my MGM Rewards benefits.
