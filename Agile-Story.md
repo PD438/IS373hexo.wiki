@@ -1,5 +1,5 @@
 Epic:
-As a new user, I need to be able to create a username and password for MGM Rewards.
+As a new user, I need to be able to create a username and password for my esports site.
 
 User Story 1:
 As a new user, I want a simple registration process so that I can easily create my MGM Rewards account.
