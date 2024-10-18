@@ -6,7 +6,7 @@ Key Features / User Stories:
 Tutorial Page Design and Content Creation:
 
 As a new user, I want a clear and well-organized tutorial page, so that I can understand how to navigate and use the Esports site.
-The tutorial page should include guides on key features such as creating an account, logging in, setting up profiles, accessing MGM Rewards, and exploring different sections of the site.
+The tutorial page should include guides on key features such as creating an account, logging in, setting up profiles, accessing Esports Page Rewards, and exploring different sections of the site.
 Access to the Tutorial Page from the Homepage:
 
 As a user, I want quick access to the tutorial page from the homepage, so that I can find help when needed.
