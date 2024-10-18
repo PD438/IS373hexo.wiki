@@ -1,35 +1,26 @@
-Epic:
-As a registered user, I need to be able to log into my Esports page account.
-
-User Story:
-As a registered user, I want to log into my account with my username and password so that I can access my MGM Rewards benefits.
+Epic: As a registered user, I need to be able to securely manage my account settings and personal information on my Esports page.
+User Story 1:
+As a registered user, I want to be able to update my profile information, so that my personal details stay accurate and up-to-date.
 
 Acceptance Criteria:
+Profile Update Access:
 
-Valid Username and Password:
+Given that I am logged into my account,
+When I navigate to my account settings,
+Then I should see an option to edit my profile details (such as name, email, and contact information).
+Profile Update Process:
 
-Given that I am on the login page,
-When I enter my valid username and password,
-Then I should be successfully logged in and redirected to my account dashboard.
-Invalid Username or Password:
+Given that I want to update my profile,
+When I enter new information in the relevant fields,
+Then I should be able to save the changes and see a confirmation message that my profile has been successfully updated.
+Error Handling for Invalid Information:
 
-Given that I am on the login page,
-When I enter an invalid username or password,
-Then I should receive an error message indicating that the login information is incorrect,
-And I should remain on the login page without being logged in.
-Locked Account after Multiple Failed Attempts:
+Given that I enter invalid information (e.g., an incorrectly formatted email address),
+When I try to save the changes,
+Then I should receive an error message explaining what needs to be corrected,
+And the changes should not be saved until the issue is resolved.
+Successful Changes in the Database:
 
-Given that I enter the wrong password 5 times,
-Then my account should be temporarily locked,
-And I should receive a message explaining that my account is locked and to try again later or reset my password.
-Forgot Password:
-
-Given that I am on the login page,
-When I click on "Forgot Password",
-Then I should be redirected to the password reset page,
-And I should be able to initiate the password recovery process by entering my email address.
-Session Management:
-
-Given that I am logged in,
-When I close my browser or remain inactive for 30 minutes,
-Then I should be automatically logged out and required to log in again to access my account.
+Given that I have updated my profile,
+When I log out and log in again,
+Then the changes should be reflected in my account.
